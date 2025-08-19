@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ibmcloud": {
+      "command": "ibmcloud",
+      "args": [
+        "--mcp-transport",
+        "stdio",
+        "--mcp-tools",
+        "target,resource_groups,cis_instance,cis_overview,cis_authenticated,cis_bot,cis_dns,cis_domain,cis_tls,cis_range"
+      ]
+    }
+  }
+}

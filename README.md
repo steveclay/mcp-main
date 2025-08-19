@@ -79,7 +79,7 @@ Verify that the `MCP OPTIONS` are available as above and proceed with configurin
     }
     ```
 
-## 🛡️ Safe mode -- Secure by default
+## 🛡️ Safe mode -- Read-only by default
 
 The default configuration of IBM Cloud MCP Server will run in **Safe Mode** which will not allow tools which make changes to IBM Cloud resources to be invoked via MCP.  To override this default behavior, use the `--mcp-allow-write` argument in the mcp configuration, eg.:
 
@@ -112,7 +112,8 @@ The container includes pre-configured profiles for different IBM Cloud services.
 make list-configs
 ```
 
-Common profiles include:
+Example profiles include:
+
 - `vpc-instance` - VPC instance management
 - `ks` - Kubernetes cluster management
 - `code_engine_apps` - Code Engine application management
@@ -150,6 +151,7 @@ Configuration profiles are selected at runtime using environment variables (CONF
 ### Running the Container with an MCP Client
 
 The container supports two configuration methods:
+
 1. **CONFIG_PROFILE** - Use a pre-defined configuration profile
 2. **IBMCLOUD_MCP_TOOLS** - Specify tools directly (fallback if CONFIG_PROFILE not set)
 

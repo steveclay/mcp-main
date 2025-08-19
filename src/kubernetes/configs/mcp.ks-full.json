@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ibmcloud": {
+      "command": "ibmcloud",
+      "args": [
+        "--mcp-transport",
+        "stdio",
+	      "--mcp-allow-write",
+        "--mcp-tools",
+        "resource_groups,target,ks"
+      ]
+    }
+  }
+}

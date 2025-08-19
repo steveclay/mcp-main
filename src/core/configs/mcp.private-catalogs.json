@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ibmcloud": {
+      "command": "ibmcloud",
+      "args": [
+        "--mcp-transport",
+        "stdio",
+        "--mcp-tools",
+        "target,catalog_utility,catalog_create,catalog_delete,catalog_entry,catalog_filter,catalog_locations,catalog_offering,catalog_get,catalog_install,catalog_list"
+      ]
+    }
+  }
+}

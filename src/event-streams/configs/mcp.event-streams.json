@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ibmcloud": {
+      "command": "ibmcloud",
+      "args": [
+        "--mcp-transport",
+        "stdio",
+        "--mcp-tools",
+        "assist,resource_groups,resource_search,resource_service-instance,catalog_locations,catalog_service,catalog_search,es"
+      ]
+    }
+  }
+}

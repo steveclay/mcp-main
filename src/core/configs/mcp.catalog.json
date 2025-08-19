@@ -6,7 +6,7 @@
         "--mcp-transport",
         "stdio",
         "--mcp-tools",
-        "catalog"
+        "target,catalog_locations,catalog_service,catalog_service-marketplace,catalog_pricing,catalog_search"
       ]
     }
   }
