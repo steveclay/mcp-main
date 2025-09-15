@@ -88,6 +88,40 @@ Verify that the `MCP OPTIONS` are available as above and proceed with configurin
     }
     ```
 
+### 📋 Use-case configurations
+
+These are helpful configurations for performing various operations with IBM Cloud using MCP. At the link you will find the configuration and tips for using each.
+
+[IBM Cloud CLI core commands](./src/core/README.md)
+
+[Context Based Routing](./src/cbr/README.md)
+
+[Cloud Automation (Deployable Architectures)](./src/cloud-automation/README.md)
+
+[Cloud Internet Services](./src/cloud-internet-services/README.md)
+
+[Cloud Logs](./src/cloudlogs/README.md)
+
+[Cloud Object Storage](./src/object-storage/README.md)
+
+[Container Registry](./src/container-registry/README.md)
+
+[Event Notifications](./src/event-notifications/README.md)
+
+[Event Streams](./src/event-streams/README.md)
+
+[IBM Kubernetes and OpenShift](./src/kubernetes/README.md)
+
+[Monitoring](./src/monitoring/README.md)
+
+[PowerVS](./src/powervs/README.md)
+
+[Serverless (Code Engine)](./src/serverless/README.md)
+
+[IBM Status](./src/status/README.md)
+
+[Virtual Private Cloud](./src/vpc/README.md)
+
 ## 🛡️ Safe mode -- Read-only by default
 
 The default configuration of IBM Cloud MCP Server will run in **Safe Mode** which will not allow tools which make changes to IBM Cloud resources to be invoked via MCP.  To override this default behavior, use the `--mcp-allow-write` argument in the mcp configuration, eg.:
